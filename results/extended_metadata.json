@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-07-13T10:29:53.679505+00:00",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2070",
+  "draft_model": "gpt2",
+  "target_model": "gpt2-medium",
+  "k_values": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "max_new_tokens": 128,
+  "prompts": [
+    "code_python",
+    "code_json",
+    "repetitive_pattern",
+    "list_items",
+    "technical_ml",
+    "wikipedia_style",
+    "creative_fiction",
+    "dialogue"
+  ],
+  "sweep_type": "extended"
+}
